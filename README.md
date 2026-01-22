@@ -1,0 +1,1 @@
+Here is the code to create a pod and service in nginx
